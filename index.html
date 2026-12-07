@@ -252,8 +252,6 @@
     .feature .ga > a{ display:flex; justify-content:center; align-items:center; aspect-ratio:16/8; }
     .feature .ga img{ display:block; max-width:100%; max-height:100%; width:auto; height:auto; border-radius:8px; transition:transform .35s ease; }
     .feature:hover .ga img{ transform:scale(1.015); }
-    .feature .ga figcaption{ margin-top:10px; font-size:.74rem; line-height:1.4; color:#6a7282; text-align:center; }
-    .feature .ga figcaption a{ color:#1f47b8; }
     .feature .body{ position:relative; padding:26px 28px 26px; display:flex; flex-direction:column; flex:1; }
     .feature .kicker{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
     .feature .new{
@@ -526,7 +524,6 @@
                      loading="lazy" decoding="async"
                      onerror="this.closest('.ga').style.display='none';">
               </a>
-              <figcaption>Graphical abstract · Vahid, Sommer &amp; Sharma, <em>Commun. Phys.</em> 9, 327 (2026), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="white-space:nowrap">CC BY 4.0</a></figcaption>
             </figure>
             <div class="body">
               <div class="kicker">
@@ -554,12 +551,11 @@
           <article class="card feature" aria-labelledby="feature-title-2">
             <figure class="ga">
               <a href="https://arxiv.org/abs/2612.07846" target="_blank" rel="noopener">
-                <img src="assets/img/graphite-stacking.png" width="1882" height="661"
-                     alt="Plots from the preprint: energy along the sliding path between AB and AA stacking of graphite for several Li contents, and the AB minus AA free-energy difference versus Li content at 0 to 900 K"
+                <img src="assets/img/li-graphite.svg" width="800" height="360"
+                     alt="Schematic: lithium ions enter AB-stacked graphite during charging, giving AA-stacked LiC6 with Li between every pair of sheets and the interlayer distance widened from 3.35 to 3.7 angstrom"
                      loading="lazy" decoding="async"
                      onerror="this.closest('.ga').style.display='none';">
               </a>
-              <figcaption>Li loading switches graphite from AB to AA stacking · Vahid <em>et al.</em>, arXiv:2612.07846</figcaption>
             </figure>
             <div class="body">
               <div class="kicker">
@@ -568,11 +564,11 @@
               </div>
               <h3 id="feature-title-2">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</h3>
               <p class="authors"><b>H. Vahid</b>, I. Abdolhosseini Sarsari, A. Sharma, M. Karttunen, T. Ala-Nissila, A. Hashemi</p>
-              <p class="sum">Predictions of the graphite anode voltage usually rest on static energies of pristine, rigidly stacked crystals. We go beyond these restrictions with molecular dynamics and free-energy calculations driven by a MACE potential trained on dispersion-corrected DFT data, made affordable by our GPU interfaces of MACE for GPUMD and ASE.</p>
+              <p class="sum">Molecular dynamics and free-energy calculations with a MACE potential trained on DFT data show how Li, temperature and defects set the stacking and voltage of graphite anodes.</p>
               <ul class="findings">
-                <li><span class="n">1</span><span>Quantum vibrations raise the average graphite–LiC<sub>6</sub> voltage by <strong>36 mV</strong> at 300 K; anharmonicity changes it by only 3 mV.</span></li>
-                <li><span class="n">2</span><span>Each carbon monovacancy per 1000 carbon sites raises the voltage by about 16 mV; divacancies and Stone–Wales defects shift it by less than half.</span></li>
-                <li><span class="n">3</span><span>Li loading switches the stacking from AB to AA between <em>x</em> = 6/36 and 7/36 in Li<sub><em>x</em></sub>C<sub>6</sub> at 300 K, and Li stabilizes the stacking with the higher migration barrier.</span></li>
+                <li><span class="n">1</span><span>Quantum vibrations raise the graphite–LiC<sub>6</sub> voltage by <strong>36 mV</strong> at 300 K.</span></li>
+                <li><span class="n">2</span><span>Each monovacancy per 1000 carbon sites adds about 16 mV.</span></li>
+                <li><span class="n">3</span><span>Li switches the stacking from AB to AA just above <em>x</em> = 1/6 in Li<sub><em>x</em></sub>C<sub>6</sub>.</span></li>
               </ul>
               <div class="actions">
                 <a class="btn primary" href="https://arxiv.org/abs/2612.07846" target="_blank" rel="noopener">Read preprint

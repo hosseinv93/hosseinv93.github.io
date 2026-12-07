@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="Schematic of lithium intercalation in graphite">
+<defs>
+<radialGradient id="gC" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#c9d2e3"/><stop offset=".55" stop-color="#6b7892"/><stop offset="1" stop-color="#36415a"/></radialGradient>
+<radialGradient id="gLi" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd3b8"/><stop offset=".5" stop-color="#ec8150"/><stop offset="1" stop-color="#b3461f"/></radialGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1A318B"/></marker>
+<marker id="tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M5 0 V10" stroke="#6a7282" stroke-width="2"/></marker>
+<style>
+.bond{stroke:#9aa5b8;stroke-width:3;stroke-linecap:round}
+.arrow{stroke:#1A318B;stroke-width:5;fill:none;stroke-linecap:round}
+.dim{stroke:#6a7282;stroke-width:1.5;fill:none}
+.lab{font:600 19px Helvetica,Arial,sans-serif;fill:#121620}
+.sub{font:14px Helvetica,Arial,sans-serif;fill:#6a7282}
+</style>
+</defs>
+<rect width="800" height="360" fill="#ffffff"/>
+<line x1="92" y1="80" x2="334" y2="80" class="bond"/>
+<circle cx="92" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="114" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="136" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="158" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="180" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="202" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="224" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="246" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="268" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="290" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="312" cy="80" r="7.5" fill="url(#gC)"/>
+<circle cx="334" cy="80" r="7.5" fill="url(#gC)"/>
+<line x1="103.0" y1="150" x2="345.0" y2="150" class="bond"/>
+<circle cx="103.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="125.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="147.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="169.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="191.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="213.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="235.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="257.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="279.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="301.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="323.0" cy="150" r="7.5" fill="url(#gC)"/>
+<circle cx="345.0" cy="150" r="7.5" fill="url(#gC)"/>
+<line x1="92" y1="220" x2="334" y2="220" class="bond"/>
+<circle cx="92" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="114" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="136" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="158" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="180" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="202" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="224" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="246" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="268" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="290" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="312" cy="220" r="7.5" fill="url(#gC)"/>
+<circle cx="334" cy="220" r="7.5" fill="url(#gC)"/>
+<line x1="103.0" y1="290" x2="345.0" y2="290" class="bond"/>
+<circle cx="103.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="125.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="147.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="169.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="191.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="213.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="235.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="257.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="279.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="301.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="323.0" cy="290" r="7.5" fill="url(#gC)"/>
+<circle cx="345.0" cy="290" r="7.5" fill="url(#gC)"/>
+<line x1="488" y1="64" x2="730" y2="64" class="bond"/>
+<circle cx="488" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="510" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="532" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="554" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="576" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="598" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="620" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="642" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="664" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="686" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="708" cy="64" r="7.5" fill="url(#gC)"/>
+<circle cx="730" cy="64" r="7.5" fill="url(#gC)"/>
+<line x1="488" y1="144" x2="730" y2="144" class="bond"/>
+<circle cx="488" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="510" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="532" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="554" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="576" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="598" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="620" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="642" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="664" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="686" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="708" cy="144" r="7.5" fill="url(#gC)"/>
+<circle cx="730" cy="144" r="7.5" fill="url(#gC)"/>
+<line x1="488" y1="224" x2="730" y2="224" class="bond"/>
+<circle cx="488" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="510" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="532" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="554" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="576" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="598" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="620" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="642" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="664" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="686" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="708" cy="224" r="7.5" fill="url(#gC)"/>
+<circle cx="730" cy="224" r="7.5" fill="url(#gC)"/>
+<line x1="488" y1="304" x2="730" y2="304" class="bond"/>
+<circle cx="488" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="510" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="532" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="554" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="576" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="598" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="620" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="642" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="664" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="686" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="708" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="730" cy="304" r="7.5" fill="url(#gC)"/>
+<circle cx="521.0" cy="104.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="587.0" cy="104.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="653.0" cy="104.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="719.0" cy="104.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="521.0" cy="184.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="587.0" cy="184.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="653.0" cy="184.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="719.0" cy="184.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="521.0" cy="264.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="587.0" cy="264.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="653.0" cy="264.0" r="10.5" fill="url(#gLi)"/>
+<circle cx="719.0" cy="264.0" r="10.5" fill="url(#gLi)"/>
+<path d="M376 184 H452" class="arrow" marker-end="url(#ah)"/>
+<circle cx="392" cy="150" r="10.5" fill="url(#gLi)"/>
+<text x="409" y="156" class="lab" text-anchor="start">Li<tspan dy="-8" font-size="14">+</tspan></text>
+<text x="412" y="214" class="sub" text-anchor="middle">charging</text>
+<path d="M750 144 v-0" />
+<text x="218.5" y="340" class="lab" text-anchor="middle">Graphite · AB stacking</text>
+<text x="609.0" y="340" class="lab" text-anchor="middle">LiC<tspan dy="5" font-size="13">6</tspan><tspan dy="-5"> · AA stacking</tspan></text>
+<path d="M76 230.5 V279.5" class="dim" marker-start="url(#tick)" marker-end="url(#tick)"/>
+<text x="68" y="260.0" class="sub" text-anchor="end">3.35 Å</text>
+<path d="M752 234.5 V293.5" class="dim" marker-start="url(#tick)" marker-end="url(#tick)"/>
+<text x="760" y="269.0" class="sub" text-anchor="start">3.7 Å</text>
+</svg>
