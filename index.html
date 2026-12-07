@@ -233,7 +233,7 @@
 
     /* Featured paper spotlight */
     .feature{
-      grid-column:1 / -1; position:relative; display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);
+      position:relative; display:flex; flex-direction:column;
       padding:0; overflow:hidden; border:1px solid transparent;
       background:
         linear-gradient(var(--surface), var(--surface)) padding-box,
@@ -246,14 +246,15 @@
         radial-gradient(520px 300px at 55% 100%, color-mix(in srgb, var(--accent-2) 10%, transparent), transparent 70%);
     }
     .feature .ga{
-      position:relative; margin:0; background:var(--media-bg); border-right:1px solid var(--hair);
+      position:relative; margin:0; background:var(--media-bg); border-bottom:1px solid var(--hair);
       display:flex; flex-direction:column; justify-content:center; padding:18px;
     }
-    .feature .ga img{ display:block; width:100%; height:auto; border-radius:8px; transition:transform .35s ease; }
+    .feature .ga > a{ display:flex; justify-content:center; align-items:center; aspect-ratio:16/8; }
+    .feature .ga img{ display:block; max-width:100%; max-height:100%; width:auto; height:auto; border-radius:8px; transition:transform .35s ease; }
     .feature:hover .ga img{ transform:scale(1.015); }
     .feature .ga figcaption{ margin-top:10px; font-size:.74rem; line-height:1.4; color:#6a7282; text-align:center; }
     .feature .ga figcaption a{ color:#1f47b8; }
-    .feature .body{ position:relative; padding:26px 28px 26px; display:flex; flex-direction:column; }
+    .feature .body{ position:relative; padding:26px 28px 26px; display:flex; flex-direction:column; flex:1; }
     .feature .kicker{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
     .feature .new{
       display:inline-flex; align-items:center; gap:6px; font-size:.7rem; font-weight:900; letter-spacing:.12em; text-transform:uppercase;
@@ -275,8 +276,6 @@
     .feature .actions{ display:flex; flex-wrap:wrap; gap:10px; margin-top:auto; }
     .feature .actions .btn{ height:40px; font-size:.9rem; }
     @media (max-width:860px){
-      .feature{ grid-template-columns:1fr; }
-      .feature .ga{ border-right:0; border-bottom:1px solid var(--hair); }
       .feature .body{ padding:22px; }
       .feature h3{ font-size:1.35rem; }
     }
@@ -525,7 +524,7 @@
                 <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42005-026-02903-1/MediaObjects/42005_2026_2903_Figa_HTML.png"
                      alt="Graphical abstract: attractive active Brownian particle condensates in an activity gradient, migrating toward higher activity, evaporating and reassembling"
                      loading="lazy" decoding="async"
-                     onerror="this.closest('.ga').style.display='none'; this.closest('.feature').style.gridTemplateColumns='1fr';">
+                     onerror="this.closest('.ga').style.display='none';">
               </a>
               <figcaption>Graphical abstract · Vahid, Sommer &amp; Sharma, <em>Commun. Phys.</em> 9, 327 (2026), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="white-space:nowrap">CC BY 4.0</a></figcaption>
             </figure>
@@ -548,6 +547,53 @@
                 </a>
                 <a class="btn" href="https://www.nature.com/articles/s42005-026-02903-1.pdf" target="_blank" rel="noopener">PDF</a>
                 <a class="btn" href="https://doi.org/10.48550/arXiv.2510.15771" target="_blank" rel="noopener">arXiv</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card feature" aria-labelledby="feature-title-2">
+            <figure class="ga">
+              <a href="https://arxiv.org/abs/2612.07846" target="_blank" rel="noopener">
+                <img src="assets/img/graphite-stacking.png" width="1882" height="661"
+                     alt="Plots from the preprint: energy along the sliding path between AB and AA stacking of graphite for several Li contents, and the AB minus AA free-energy difference versus Li content at 0 to 900 K"
+                     loading="lazy" decoding="async"
+                     onerror="this.closest('.ga').style.display='none';">
+              </a>
+              <figcaption>Li loading switches graphite from AB to AA stacking · Vahid <em>et al.</em>, arXiv:2612.07846</figcaption>
+            </figure>
+            <div class="body">
+              <div class="kicker">
+                <span class="new">New preprint</span>
+                <span class="journal">arXiv · Dec 2026</span>
+              </div>
+              <h3 id="feature-title-2">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</h3>
+              <p class="authors"><b>H. Vahid</b>, I. Abdolhosseini Sarsari, A. Sharma, M. Karttunen, T. Ala-Nissila, A. Hashemi</p>
+              <p class="sum">Predictions of the graphite anode voltage usually rest on static energies of pristine, rigidly stacked crystals. We go beyond these restrictions with molecular dynamics and free-energy calculations driven by a MACE potential trained on dispersion-corrected DFT data, made affordable by our GPU interfaces of MACE for GPUMD and ASE.</p>
+              <ul class="findings">
+                <li><span class="n">1</span><span>Quantum vibrations raise the average graphite–LiC<sub>6</sub> voltage by <strong>36 mV</strong> at 300 K; anharmonicity changes it by only 3 mV.</span></li>
+                <li><span class="n">2</span><span>Each carbon monovacancy per 1000 carbon sites raises the voltage by about 16 mV; divacancies and Stone–Wales defects shift it by less than half.</span></li>
+                <li><span class="n">3</span><span>Li loading switches the stacking from AB to AA between <em>x</em> = 6/36 and 7/36 in Li<sub><em>x</em></sub>C<sub>6</sub> at 300 K, and Li stabilizes the stacking with the higher migration barrier.</span></li>
+              </ul>
+              <div class="actions">
+                <a class="btn primary" href="https://arxiv.org/abs/2612.07846" target="_blank" rel="noopener">Read preprint
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <a class="btn" href="https://arxiv.org/pdf/2612.07846" target="_blank" rel="noopener">PDF</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card research-card">
+            <div class="media">
+              <img src="assets/img/mace-gpu-speed.png" width="698" height="668" alt="Time per MD step versus number of atoms for LiC6 with MACE: GPUMD and the modified ASE calculator are about 10 to 30 times faster than the standard ASE calculator" loading="lazy">
+            </div>
+            <div class="body">
+              <span class="tag">Machine learning · Open-source code</span>
+              <h3>Fast MACE molecular dynamics on GPUs</h3>
+              <p>GPU-resident MACE machine-learning potentials for molecular dynamics on one NVIDIA GPU: CUDA graphs, compiled inference and a GPU neighbour list. In double precision the forces match the reference MACE calculator to rounding, at up to 30&times; the speed of the standard ASE calculator.</p>
+              <div class="ref">
+                <a href="https://github.com/hosseinv93/mace-gpumd-interface" target="_blank" rel="noopener">mace-gpumd-interface</a>: MACE in GPUMD ·
+                <a href="https://github.com/hosseinv93/mace-ase-gpu" target="_blank" rel="noopener">mace-ase-gpu</a>: drop-in MACE calculator and MD for ASE
               </div>
             </div>
           </article>
@@ -599,19 +645,6 @@
             </div>
           </article>
 
-          <article class="card research-card compact">
-            <div class="body">
-              <div class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/><rect x="9" y="9" width="6" height="6"/></svg>
-              </div>
-              <span class="tag">Methods</span>
-              <h3>Machine learning &amp; HPC workflows</h3>
-              <p>Machine-learning interatomic potentials (MLIP, NEP/GPUMD), active-learning workflows and scalable Python pipelines for large-scale molecular simulation data.</p>
-              <div class="ref">
-                <a href="https://github.com/hosseinv93/analysis" target="_blank" rel="noopener">Analysis tools on GitHub →</a>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -633,6 +666,14 @@
 
         <!-- To add news: copy an <li class="tl-item"> block to the top. data-type = Paper | Talk | Grant | Position | School | Visit -->
         <ol class="timeline" id="timeline">
+          <li class="tl-item" data-type="Paper">
+            <time class="tl-date" datetime="2026-12-04">Dec 2026</time>
+            <div class="tl-body">
+              <span class="tl-type">Preprint</span>
+              <p class="tl-title"><a href="https://arxiv.org/abs/2612.07846" target="_blank" rel="noopener">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</a></p>
+              <p class="tl-meta">Posted on arXiv</p>
+            </div>
+          </li>
           <li class="tl-item" data-type="Paper">
             <time class="tl-date" datetime="2026-10-14">Oct 2026</time>
             <div class="tl-body">
@@ -797,6 +838,14 @@
         <div class="card" id="pubList">
           <h3 class="pub-year">2026</h3>
           <ol class="pubs">
+            <li class="pub" data-first>
+              <div>
+                <div class="pub-title">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</div>
+                <div class="pub-authors"><span class="me">H. Vahid</span>, I. Abdolhosseini Sarsari, A. Sharma, M. Karttunen, T. Ala-Nissila, A. Hashemi</div>
+                <div class="pub-venue">arXiv:2612.07846 (2026), preprint</div>
+              </div>
+              <a class="pub-link" href="https://arxiv.org/abs/2612.07846" target="_blank" rel="noopener">arXiv</a>
+            </li>
             <li class="pub" data-first>
               <div>
                 <div class="pub-title">Self-organization and collective migration of active condensates</div>
